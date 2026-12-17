@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+httpx>=0.28,<1
+uvicorn>=0.34,<1
+psycopg[binary,pool]>=3.2,<4
+langchain-core>=1.2,<2
+langchain-ollama>=1.0,<2
+langchain-text-splitters>=1.0,<2
+ollama>=0.6,<1
+python-multipart>=0.0.22,<1
